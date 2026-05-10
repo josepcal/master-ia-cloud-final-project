@@ -1,0 +1,22 @@
+## scaffolding creation
+
+# Step 1 create local project skeleton and publish it
+1- create project skeleton "create_project_bash.sh"
+2- git init
+3- git add .
+4- git commit -m 'Initial project skeleton'
+
+# Step 2 create GitHub project
+1- Create dev_env_setup/github folcer
+2- copy from Module 8 (Cloud) , module 2 example (terraform IaaC example)
+3- execute and create the repo:
+  317  cd master-ai-cloud-project/
+  318  cd dev_env_setup/github/
+  319  ls
+  320  export GITHUB_TOKEN="<redacted>"
+  321  terraform init
+  322   terraform plan
+  323  terraform apply
+
+# step 3 : upload repo
+1- upload codebase into github repo 
